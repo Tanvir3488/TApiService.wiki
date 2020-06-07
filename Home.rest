@@ -22,7 +22,7 @@ public class MainActivity implements BasicFunctionListener {
 
  basicFunction.savePreference("USER_NAME", USER_NAME); /one of basic method you can use
 
-  basicFunction.getResponceData(URL, jsonObject.toString(), REQUEST_CODE,REQUEST_METHOD); // Api Calling
+  basicFunction.getResponceData(URL, DATA, REQUEST_CODE,REQUEST_METHOD); // Api Calling
 
 }
 
